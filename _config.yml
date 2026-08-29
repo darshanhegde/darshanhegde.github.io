@@ -2,7 +2,7 @@
 # Site settings
 # -----------------------------------------------------------------------------
 
-title: # the website title (if blank, full name will be used instead)
+title: blank # the literal word "blank" makes the theme render first_name + last_name instead of a title
 first_name: Darshan
 middle_name:
 last_name: Hegde
