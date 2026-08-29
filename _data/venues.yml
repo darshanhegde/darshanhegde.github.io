@@ -1,9 +1,8 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
+"NLP":
   color: "#00369f"
 
-"PhysRev":
-  url: https://journals.aps.org/
-
-"Vision":
+"AV-Perception":
   color: "#009f36"
+
+"AV-Prediction":
+  color: "#9f3600"

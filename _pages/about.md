@@ -2,22 +2,18 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: <a href="#">Affiliations:</a> Co-founder & CTO @ <a href="https://outrun.bot/">Outrun Robotics, Inc</a> where we are working on building deployment layer for accelerating wide-spread adoption of robots.
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
+selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
 announcements:
-  enabled: true # includes a list of news items
+  enabled: false # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
   limit: 5 # leave blank to include all the news in the `_news` folder
 
@@ -27,8 +23,10 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+<a href="#">Current Research Interests: </a> Post-training and fine-tuning of robotic behavior models. More specifically around reward models, offline RL and online RL methods to make them reliable (>99.9% success rate) and performant (matching human throughputs).
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+I also write <a href="/blog/">commentaries and summaries</a> on latest research in the field. Previously, worked on behavior models for tactile multi-fingured dexterity at <a href="https://www.tactasystems.com/">Tacta Systems, Inc</a>, worked on grasping at <a href="https://dexterity.ai/">Dexterity, Inc</a>, worked on perception & prediction for self-driving at <a href="https://aurora.tech/">Aurora Innovation</a> & <a href="https://www.uber.com/">Uber ATG</a> & <a href="https://www.nvidia.com/en-us/">NVIDIA</a>.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+I graduated from <a href="https://cds.nyu.edu/">Center for Data Science, New York University</a> with MS in data science with deep learning & high performance computing concentration. I was also a part-time student at <a href="https://online.stanford.edu/programs/robotics-and-autonomous-systems-graduate-program">Robotics Graduate Program, Stanford University</a>.
+
+Curriculum Vitae: <a href="/cv/">here</a>.
