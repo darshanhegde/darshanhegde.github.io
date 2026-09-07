@@ -1,3 +1,23 @@
 metadata:
-  last_updated: '2026-08-29'
-papers: {}
+  last_updated: '2026-09-07'
+papers:
+  lKnWPLIAAAAJ:2osOgNQ5qMEC:
+    citations: 135
+    title: Multi-view fusion of sensor data for improved perception and prediction in autonomous driving
+    year: '2022'
+  lKnWPLIAAAAJ:9yKSN-GCB0IC:
+    citations: 32
+    title: Improving movement prediction of traffic actors using off-road loss and bias mitigation
+    year: '2019'
+  lKnWPLIAAAAJ:d1gkVwhDpl0C:
+    citations: 208
+    title: Sensor fusion for joint 3d object detection and semantic segmentation
+    year: '2019'
+  lKnWPLIAAAAJ:qjMakFHDy7sC:
+    citations: 0
+    title: Convolution Neural Networks for representing sentences/documents
+    year: '2015'
+  lKnWPLIAAAAJ:u5HHmVD_uO8C:
+    citations: 497
+    title: Temporal analysis of language through neural language models
+    year: '2014'
